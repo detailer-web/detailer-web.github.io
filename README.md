@@ -1,2 +1,1 @@
-# detailer-web.github.io
-detailer-web.github.io
+[디테일러](https://detailer-web.github.io/)
